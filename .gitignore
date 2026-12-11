@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# DataCraft Lab - Data and privacy protection
+/data/*
+!/data/README.md
+
+# Private credentials and configuration
+.env
+.env.*
+!.env.example
+/secrets/
+/private/
+
+# Local experiment outputs
+/outputs/
+/artifacts/
+/checkpoints/
+
+# Local development
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/

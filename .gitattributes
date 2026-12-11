@@ -1,0 +1,28 @@
+# Consistent line endings across platforms
+* text=auto
+
+# Documentation and source files
+*.md text eol=lf
+*.py text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+# Repository configuration
+.gitignore text eol=lf
+.gitattributes text eol=lf
