@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="420"
+     viewBox="0 0 1200 420"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">DataCraft Lab</title>
+  <desc id="description">
+    An independent data science laboratory by Nipuni Theekshana.
+  </desc>
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="100%" stop-color="#112B39"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40"
+             patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40"
+            fill="none"
+            stroke="#294252"
+            stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420"
+        rx="18" fill="url(#background)"/>
+
+  <rect width="1200" height="420"
+        rx="18" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Connected data network -->
+  <g transform="translate(65 85)">
+
+    <circle cx="120" cy="120" r="112"
+            fill="none"
+            stroke="#24535D"
+            stroke-dasharray="4 8"/>
+
+    <g fill="none" stroke="#4DE3CB" stroke-width="2">
+      <path d="M20 120L75 30L170 45L220 125
+               L155 210L60 195Z"/>
+      <path d="M20 120L170 45L155 210L75 30
+               L220 125L60 195L170 45"/>
+      <path d="M20 120L220 125"/>
+    </g>
+
+    <g fill="#4DE3CB">
+      <circle cx="20" cy="120" r="7"/>
+      <circle cx="75" cy="30" r="7"/>
+      <circle cx="170" cy="45" r="7"/>
+      <circle cx="220" cy="125" r="7"/>
+      <circle cx="155" cy="210" r="7"/>
+      <circle cx="60" cy="195" r="7"/>
+    </g>
+  </g>
+
+  <!-- Project identity -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <text x="350" y="92"
+          fill="#4DE3CB"
+          font-size="16"
+          letter-spacing="5">
+      INDEPENDENT DATA LABORATORY
+    </text>
+
+    <text x="345" y="180"
+          fill="#F4F7FA"
+          font-size="82"
+          font-weight="700">
+      DataCraft Lab
+    </text>
+
+    <text x="350" y="230"
+          fill="#A3B7C8"
+          font-size="22"
+          letter-spacing="4">
+      EXPLORE. ENGINEER. UNDERSTAND.
+    </text>
+
+    <path d="M350 258H1120"
+          stroke="#34515F"
+          stroke-width="1"/>
+
+    <text x="350" y="292"
+          fill="#E1E8EF"
+          font-size="17"
+          letter-spacing="1.5">
+      DATA SCIENCE / ANALYTICS / MACHINE LEARNING
+    </text>
+
+    <text x="350" y="335"
+          fill="#4DE3CB"
+          font-size="18">
+      An open-source initiative by Nipuni Theekshana
+    </text>
+
+    <text x="60" y="390"
+          fill="#7D98AB"
+          font-size="13"
+          letter-spacing="3">
+      DCL - 001
+    </text>
+
+    <text x="1140" y="390"
+          text-anchor="end"
+          fill="#7D98AB"
+          font-size="13"
+          letter-spacing="3">
+      EST. 2026
+    </text>
+
+  </g>
+</svg>
